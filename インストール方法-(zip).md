@@ -20,7 +20,7 @@ _※ .NET Framework 4.7.2 がインストールされていない場合、別途
 * `C:\Users\[ユーザー名]\AppData\Local\Honememo\wptscs.exe_[～]\[バージョン番号]\user.config`
 
 # 警告が表示される場合
-Windows 10などの場合、wptscs.exeの実行時に「[WindowsによってPCが保護されました](https://faq.nec-lavie.jp/qasearch/1007/app/servlet/qadoc?QID=020594)」という警告メッセージが表示される可能性があります。この場合、ダウンロードしたファイルが信用できるかをご自身で判断した上で、「詳細情報」→「実行」で実行してください。
+Windows 11などの場合、wptscs.exeの実行時に「[WindowsによってPCが保護されました](https://faq.nec-lavie.jp/qasearch/1007/app/servlet/qadoc?QID=020594)」という警告メッセージが表示される可能性があります。この場合、ダウンロードしたファイルが信用できるかをご自身で判断した上で、「詳細情報」→「実行」で実行してください。
 
 # バージョンアップ方法
 インストールしたファイルを上書きしてください。  
